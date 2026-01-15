@@ -14,6 +14,7 @@ namespace AboutEcommerceApplication.Domain.Entities
 
         private Order() { }
 
+        //adding some items to order
         public Order(List<OrderItem> items)
         {
             Id = Guid.NewGuid();
